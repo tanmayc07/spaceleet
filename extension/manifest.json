@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "SpaceLeet",
+  "version": "1.0.0",
+  "description": "Practice previously solved LeetCode problems with a daily spaced repetition queue.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "SpaceLeet reviews" },
+  "content_scripts": [{
+    "matches": ["https://leetcode.com/*"],
+    "js": ["schedule.js", "widget.js"]
+  }]
+}
